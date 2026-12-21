@@ -1,0 +1,4 @@
+test_id,test_case,expected,observed,pass_fail,evidence
+T01,"Normal input (reset=0,enable=1,a=1,b=1)",1,1,PASS,"validation-evidence.log: T01 expected=1 observed=1 match=PASS"
+T02,"Missing input (input_a=X)",X,X,PASS,"validation-evidence.log: T02 expected=x observed=x match=PASS"
+T03,"Constraint violation (enable=X)",X,X,PASS,"validation-evidence.log: T03 expected=x observed=x match=PASS"

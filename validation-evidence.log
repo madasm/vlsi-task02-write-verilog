@@ -1,0 +1,4 @@
+T01 reset=0 enable=1 a=1 b=1 expected=1 observed=1 match=PASS
+T02 reset=0 enable=1 a=x b=1 expected=x observed=x match=PASS
+T03 reset=0 enable=x a=1 b=1 expected=x observed=x match=PASS
+tb_small_logic.v:25: $finish called at 3000 (1ps)
